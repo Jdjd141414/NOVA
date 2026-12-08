@@ -22,3 +22,5 @@
     https://www.amazon.com/HiLetgo-Adater-Interface-Conversion-Arduino/dp/B07BJ2P6X6
 
     https://www.amazon.com/SanDisk-Ultra-SDSQUNS-016G-GN3MN-UHS-I-microSDHC/dp/B074B4P7KD/ref=sr_1_1?crid=1BYUAEVIOCU1J&dib=eyJ2IjoiMSJ9.q1TGhc4twPHe9o0A2_tR0EtAMkSDl1AwvKl4wefjpVfkdkok4RZ7RfnQ-PZ0EbwUubyj8Vcs2_J1F2apQo35rE4941G-mVHMhGYefjcNo_Nz7yPjy6vlXM2VXGiAym5WaWX_EilEDq779Wvg7OYZyvVP9lHD0jfTjAMuvrd4GnVXMdzzui-KIbnkDl_Bam_PlOFeZjXa6jiDp7Y5vr8GSBbEknke3Z9o0ue5YhqKVDNvkCIi7cFpt8OovvMfeTDiIl7t5Zb66I7g62NoY6j7xztsN-uFo9vuVo4lw9zvCVQ.VDyt4RcFy1QJfKgbf3k2E8ot0vCY3vtgMJC3Rtla9mQ&dib_tag=se&keywords=micro+sd+card+16gb+sandisk&qid=1796347490&s=electronics&sprefix=micro+sd+card+16gb+s%2Celectronics%2C150&sr=1-1
+
+⟡ You can also join the discord here --> https://discord.gg/ttaKQ45Htn
