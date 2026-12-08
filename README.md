@@ -14,6 +14,7 @@
 
 ⟡ What devices online should I get? ⟡
   I recommend the following:
+    
     https://www.amazon.com/DevKitC-1-Development-Bluetooth-Arduino-Antenna/dp/B0FVD5FQ79/ref=sr_1_9?dib=eyJ2IjoiMSJ9.YbNjTfAidGr9MGQwrk_tWdIXchUZNKdOjpG4NY1iBS43ODLpqkr9T9-EEldK3DE6HC4_1rRfU_XGOdFv9XaQcaK7f6__303KUKfkRQhNMwo7JptVEq9o9a-Nf3bqEnmp-TcLoDS5svzJM5g_PS7THleXgB0bhLkgtBLrxHOXggQ1kgK8etABBNA2zrNp2YcHDMH6VcfJdD3pGlVOCMZlvWJuFIz7acdDEFXalm1mEx8.PFez6HZDo55A6zh01BvsLkb3UCAmAETlq9SP7t1KUMA&dib_tag=se&keywords=ESP32-S3-DEV-KIT&qid=1796616462&sr=8-9&th=1
 
     https://www.amazon.com/California-JOS-Breadboard-Optional-Multicolored/dp/B0BRTKTV64/ref=sr_1_3?crid=3KKGXADKGXD2Z&dib=eyJ2IjoiMSJ9.iEkuk0m0zIItfwqMK0HzTXMtf2Ak6MxYe4scU208NM2xUjRyzGGD67jlZzAe1YPTnf-DFM5EcgsLS2Mv04IJdEFM1_Hnd7HdXXKzj209YstRC5Waun9qwMiJsdlQzxJ-0PGngSepKsXtpODA32uK78-pbAL_PbZpOkIjwXwMkJZgMVeri2QFfzT8ZVAzaKM6iPzudO2x2R6eqP5VDl8BXxnu7dSc6WiaMuLQw9fmygk.jSmvZUn_F5Oue9h41xL_MmULyDIjJbGRkpJ8otClVxg&dib_tag=se&keywords=female%2Bto%2Bfemale%2Bjumper%2Bwires%2Bshort&qid=1796341036&sprefix=female%2Bto%2Bfemale%2Bjumper%2Bwires%2Bs%2Caps%2C122&sr=8-3&th=1
